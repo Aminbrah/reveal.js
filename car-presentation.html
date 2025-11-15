@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>The Evolution and Future of Cars</title>
+
+	<link rel="stylesheet" href="dist/reset.css">
+	<link rel="stylesheet" href="dist/reveal.css">
+	<link rel="stylesheet" href="dist/theme/black.css" id="theme">
+	<link rel="stylesheet" href="plugin/highlight/monokai.css">
+
+	<style>
+		.reveal h1, .reveal h2, .reveal h3 {
+			text-transform: none;
+		}
+		.reveal .slides section .fragment.highlight-current-blue.current-fragment {
+			color: #42affa;
+		}
+		.two-column {
+			display: flex;
+			gap: 2rem;
+		}
+		.two-column > div {
+			flex: 1;
+		}
+		.icon-list {
+			list-style: none;
+			padding-left: 0;
+		}
+		.icon-list li:before {
+			content: "🚗 ";
+			margin-right: 0.5rem;
+		}
+		.stat-box {
+			background: rgba(255, 255, 255, 0.1);
+			padding: 1rem;
+			border-radius: 10px;
+			margin: 0.5rem;
+		}
+		.stat-number {
+			font-size: 2.5em;
+			color: #42affa;
+			font-weight: bold;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="reveal">
+		<div class="slides">
+
+			<!-- Title Slide -->
+			<section data-auto-animate data-background-gradient="linear-gradient(45deg, #1a1a2e, #16213e)">
+				<h1 data-id="title" style="font-size: 3em;">🚗 The Automobile</h1>
+				<p data-id="subtitle">Evolution, Innovation, and the Road Ahead</p>
+			</section>
+
+			<!-- Table of Contents -->
+			<section data-auto-animate>
+				<h2 data-id="title">Agenda</h2>
+				<ul>
+					<li class="fragment">History of the Automobile</li>
+					<li class="fragment">How Cars Work</li>
+					<li class="fragment">Types of Vehicles</li>
+					<li class="fragment">Modern Technology</li>
+					<li class="fragment">Electric Revolution</li>
+					<li class="fragment">Autonomous Driving</li>
+					<li class="fragment">Environmental Impact</li>
+					<li class="fragment">The Future of Mobility</li>
+				</ul>
+			</section>
+
+			<!-- History Section -->
+			<section>
+				<section data-background="#2c3e50">
+					<h2>History of the Automobile</h2>
+					<p>From horse carriages to self-driving cars</p>
+				</section>
+
+				<section>
+					<h3>Early Innovations (1886-1900s)</h3>
+					<div class="two-column">
+						<div>
+							<h4>Key Milestones</h4>
+							<ul style="font-size: 0.8em;">
+								<li class="fragment">1886: Karl Benz patents the Motorwagen</li>
+								<li class="fragment">1891: Panhard et Levassor introduces front engine</li>
+								<li class="fragment">1897: Rudolf Diesel creates diesel engine</li>
+								<li class="fragment">1901: Mercedes introduces the modern car design</li>
+							</ul>
+						</div>
+						<div>
+							<div class="stat-box fragment">
+								<p>First Production Car</p>
+								<div class="stat-number">1886</div>
+								<p style="font-size: 0.7em;">Benz Patent-Motorwagen</p>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>Mass Production Era (1900s-1920s)</h3>
+					<ul>
+						<li class="fragment"><strong>1908:</strong> Ford Model T introduced</li>
+						<li class="fragment"><strong>1913:</strong> Assembly line revolutionizes manufacturing</li>
+						<li class="fragment"><strong>Impact:</strong> Made cars affordable for middle class</li>
+					</ul>
+					<div class="stat-box fragment" style="margin-top: 2rem;">
+						<p>Model T Production (1908-1927)</p>
+						<div class="stat-number">15M+</div>
+						<p style="font-size: 0.7em;">units produced</p>
+					</div>
+				</section>
+
+				<section>
+					<h3>Modern Era Highlights</h3>
+					<ul style="font-size: 0.85em;">
+						<li class="fragment">1930s-1940s: Streamlined designs, automatic transmission</li>
+						<li class="fragment">1950s-1960s: Muscle cars, highway systems expand</li>
+						<li class="fragment">1970s: Oil crisis, focus on fuel efficiency</li>
+						<li class="fragment">1980s-1990s: Computer integration, safety features</li>
+						<li class="fragment">2000s: Hybrid vehicles, GPS navigation</li>
+						<li class="fragment">2010s+: Electric vehicles, autonomous technology</li>
+					</ul>
+				</section>
+			</section>
+
+			<!-- How Cars Work -->
+			<section>
+				<section data-background="#34495e">
+					<h2>How Cars Work</h2>
+					<p>Understanding the mechanics</p>
+				</section>
+
+				<section>
+					<h3>Internal Combustion Engine (ICE)</h3>
+					<div class="two-column">
+						<div>
+							<h4>The Four-Stroke Cycle</h4>
+							<ol style="font-size: 0.8em;">
+								<li class="fragment"><strong>Intake:</strong> Air-fuel mixture enters</li>
+								<li class="fragment"><strong>Compression:</strong> Piston compresses mixture</li>
+								<li class="fragment"><strong>Combustion:</strong> Spark ignites mixture</li>
+								<li class="fragment"><strong>Exhaust:</strong> Gases expelled</li>
+							</ol>
+						</div>
+						<div>
+							<div class="fragment" style="margin-top: 2rem;">
+								<p style="font-size: 0.9em;"><strong>Typical Engine Specs:</strong></p>
+								<ul style="font-size: 0.7em; text-align: left;">
+									<li>4-8 cylinders</li>
+									<li>1.5L - 6.0L+ displacement</li>
+									<li>100-700+ horsepower</li>
+									<li>Efficiency: 20-40%</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>Major Vehicle Systems</h3>
+					<div class="r-hstack" style="align-items: flex-start;">
+						<div class="fragment" style="flex: 1;">
+							<h4 style="font-size: 0.9em;">Powertrain</h4>
+							<ul style="font-size: 0.6em;">
+								<li>Engine/Motor</li>
+								<li>Transmission</li>
+								<li>Drivetrain</li>
+								<li>Differential</li>
+							</ul>
+						</div>
+						<div class="fragment" style="flex: 1;">
+							<h4 style="font-size: 0.9em;">Chassis</h4>
+							<ul style="font-size: 0.6em;">
+								<li>Frame/Unibody</li>
+								<li>Suspension</li>
+								<li>Steering</li>
+								<li>Brakes</li>
+							</ul>
+						</div>
+						<div class="fragment" style="flex: 1;">
+							<h4 style="font-size: 0.9em;">Electrical</h4>
+							<ul style="font-size: 0.6em;">
+								<li>Battery</li>
+								<li>Alternator</li>
+								<li>ECU/Computer</li>
+								<li>Sensors</li>
+							</ul>
+						</div>
+						<div class="fragment" style="flex: 1;">
+							<h4 style="font-size: 0.9em;">Body</h4>
+							<ul style="font-size: 0.6em;">
+								<li>Exterior panels</li>
+								<li>Interior cabin</li>
+								<li>Safety systems</li>
+								<li>Aerodynamics</li>
+							</ul>
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>Transmission Types</h3>
+					<ul>
+						<li class="fragment"><strong>Manual:</strong> Driver shifts gears manually</li>
+						<li class="fragment"><strong>Automatic:</strong> Torque converter, shifts automatically</li>
+						<li class="fragment"><strong>CVT:</strong> Continuously variable, infinite ratios</li>
+						<li class="fragment"><strong>Dual-Clutch:</strong> Two clutches for fast shifts</li>
+						<li class="fragment"><strong>Single-Speed:</strong> Common in EVs (no shifting needed)</li>
+					</ul>
+				</section>
+			</section>
+
+			<!-- Types of Vehicles -->
+			<section>
+				<section data-background="#27ae60">
+					<h2>Types of Vehicles</h2>
+					<p>From compact sedans to heavy-duty trucks</p>
+				</section>
+
+				<section>
+					<h3>Passenger Cars</h3>
+					<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; font-size: 0.75em;">
+						<div class="fragment stat-box">
+							<h4>Sedan</h4>
+							<p>4-door, separate trunk<br>Example: Honda Accord</p>
+						</div>
+						<div class="fragment stat-box">
+							<h4>Coupe</h4>
+							<p>2-door, sporty design<br>Example: BMW M4</p>
+						</div>
+						<div class="fragment stat-box">
+							<h4>Hatchback</h4>
+							<p>Rear door, versatile cargo<br>Example: Volkswagen Golf</p>
+						</div>
+						<div class="fragment stat-box">
+							<h4>Wagon</h4>
+							<p>Extended roof, more space<br>Example: Volvo V90</p>
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>SUVs and Trucks</h3>
+					<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; font-size: 0.75em;">
+						<div class="fragment stat-box">
+							<h4>Compact SUV</h4>
+							<p>Higher ride, efficient<br>Example: Mazda CX-5</p>
+						</div>
+						<div class="fragment stat-box">
+							<h4>Full-Size SUV</h4>
+							<p>3 rows, towing capable<br>Example: Chevrolet Tahoe</p>
+						</div>
+						<div class="fragment stat-box">
+							<h4>Pickup Truck</h4>
+							<p>Open cargo bed, utility<br>Example: Ford F-150</p>
+						</div>
+						<div class="fragment stat-box">
+							<h4>Crossover</h4>
+							<p>Car-based, fuel efficient<br>Example: Toyota RAV4</p>
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>Performance and Specialty</h3>
+					<ul>
+						<li class="fragment"><strong>Sports Car:</strong> High performance, agile (Porsche 911)</li>
+						<li class="fragment"><strong>Supercar:</strong> Exotic, extreme performance (Ferrari, Lamborghini)</li>
+						<li class="fragment"><strong>Luxury:</strong> Premium features, comfort (Mercedes S-Class)</li>
+						<li class="fragment"><strong>Convertible:</strong> Retractable roof (Mazda MX-5)</li>
+						<li class="fragment"><strong>Minivan:</strong> Family hauler (Honda Odyssey)</li>
+						<li class="fragment"><strong>Off-Road:</strong> Rugged terrain capability (Jeep Wrangler)</li>
+					</ul>
+				</section>
+			</section>
+
+			<!-- Modern Technology -->
+			<section>
+				<section data-background="#8e44ad">
+					<h2>Modern Car Technology</h2>
+					<p>Connected, intelligent, and safe</p>
+				</section>
+
+				<section>
+					<h3>Safety Systems</h3>
+					<div class="two-column">
+						<div>
+							<h4>Active Safety</h4>
+							<ul style="font-size: 0.75em;">
+								<li class="fragment">Adaptive Cruise Control</li>
+								<li class="fragment">Lane Keeping Assist</li>
+								<li class="fragment">Automatic Emergency Braking</li>
+								<li class="fragment">Blind Spot Monitoring</li>
+								<li class="fragment">Rear Cross-Traffic Alert</li>
+							</ul>
+						</div>
+						<div>
+							<h4>Passive Safety</h4>
+							<ul style="font-size: 0.75em;">
+								<li class="fragment">Airbags (front, side, curtain)</li>
+								<li class="fragment">Crumple zones</li>
+								<li class="fragment">Seat belts with pretensioners</li>
+								<li class="fragment">Reinforced cabin structure</li>
+								<li class="fragment">LATCH child seat anchors</li>
+							</ul>
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>Infotainment and Connectivity</h3>
+					<ul>
+						<li class="fragment"><strong>Large Touchscreens:</strong> 8-17+ inch displays</li>
+						<li class="fragment"><strong>Apple CarPlay / Android Auto:</strong> Smartphone integration</li>
+						<li class="fragment"><strong>Voice Assistants:</strong> Hands-free control</li>
+						<li class="fragment"><strong>Over-the-Air Updates:</strong> Software improvements remotely</li>
+						<li class="fragment"><strong>WiFi Hotspots:</strong> Internet connectivity</li>
+						<li class="fragment"><strong>Premium Audio:</strong> Surround sound systems</li>
+					</ul>
+				</section>
+
+				<section>
+					<h3>Advanced Driver Assistance (ADAS)</h3>
+					<div class="stat-box fragment">
+						<p>Sensors used in modern vehicles:</p>
+					</div>
+					<div class="r-hstack" style="margin-top: 1rem;">
+						<div class="fragment" style="flex: 1; font-size: 0.7em;">
+							<strong>Cameras</strong><br>
+							360° view<br>
+							Traffic sign recognition
+						</div>
+						<div class="fragment" style="flex: 1; font-size: 0.7em;">
+							<strong>Radar</strong><br>
+							Distance monitoring<br>
+							Adaptive cruise
+						</div>
+						<div class="fragment" style="flex: 1; font-size: 0.7em;">
+							<strong>Ultrasonic</strong><br>
+							Parking sensors<br>
+							Close-range detection
+						</div>
+						<div class="fragment" style="flex: 1; font-size: 0.7em;">
+							<strong>LiDAR</strong><br>
+							3D mapping<br>
+							Autonomous driving
+						</div>
+					</div>
+				</section>
+			</section>
+
+			<!-- Electric Revolution -->
+			<section>
+				<section data-background="#16a085">
+					<h2>The Electric Revolution</h2>
+					<p>Powering the future sustainably</p>
+				</section>
+
+				<section>
+					<h3>How Electric Vehicles Work</h3>
+					<ul>
+						<li class="fragment"><strong>Battery Pack:</strong> Lithium-ion cells store energy</li>
+						<li class="fragment"><strong>Electric Motor:</strong> Converts electricity to motion</li>
+						<li class="fragment"><strong>Power Electronics:</strong> Controls energy flow</li>
+						<li class="fragment"><strong>Regenerative Braking:</strong> Recovers energy when slowing</li>
+						<li class="fragment"><strong>Onboard Charger:</strong> Converts AC to DC for battery</li>
+					</ul>
+				</section>
+
+				<section>
+					<h3>EV Advantages</h3>
+					<div class="two-column">
+						<div>
+							<h4>Performance</h4>
+							<ul style="font-size: 0.75em;">
+								<li class="fragment">Instant torque</li>
+								<li class="fragment">Smooth acceleration</li>
+								<li class="fragment">Lower center of gravity</li>
+								<li class="fragment">Quiet operation</li>
+							</ul>
+						</div>
+						<div>
+							<h4>Economics</h4>
+							<ul style="font-size: 0.75em;">
+								<li class="fragment">Lower fuel costs</li>
+								<li class="fragment">Reduced maintenance</li>
+								<li class="fragment">Tax incentives</li>
+								<li class="fragment">HOV lane access</li>
+							</ul>
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>Charging Infrastructure</h3>
+					<div style="font-size: 0.8em;">
+						<div class="fragment stat-box">
+							<strong>Level 1 (120V)</strong><br>
+							2-5 miles per hour | Home outlet
+						</div>
+						<div class="fragment stat-box">
+							<strong>Level 2 (240V)</strong><br>
+							10-60 miles per hour | Home/public chargers
+						</div>
+						<div class="fragment stat-box">
+							<strong>DC Fast Charging</strong><br>
+							100-300+ miles in 30 min | Highway stations
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>Leading EV Manufacturers</h3>
+					<div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.5rem; font-size: 0.65em;">
+						<div class="fragment stat-box">
+							<strong>Tesla</strong><br>
+							Model 3, Model Y<br>
+							Range: 250-400 mi
+						</div>
+						<div class="fragment stat-box">
+							<strong>BYD</strong><br>
+							Seal, Dolphin<br>
+							Leading in China
+						</div>
+						<div class="fragment stat-box">
+							<strong>Volkswagen</strong><br>
+							ID.4, ID.Buzz<br>
+							Mass market focus
+						</div>
+						<div class="fragment stat-box">
+							<strong>Hyundai/Kia</strong><br>
+							Ioniq 5/6, EV6<br>
+							Fast charging
+						</div>
+						<div class="fragment stat-box">
+							<strong>Ford</strong><br>
+							F-150 Lightning, Mustang Mach-E<br>
+							Truck leadership
+						</div>
+						<div class="fragment stat-box">
+							<strong>Rivian</strong><br>
+							R1T, R1S<br>
+							Adventure EVs
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>Battery Technology</h3>
+					<ul>
+						<li class="fragment"><strong>Current:</strong> Lithium-ion (300-500 Wh/kg)</li>
+						<li class="fragment"><strong>Improving:</strong> 4680 cells, LFP chemistry</li>
+						<li class="fragment"><strong>Future:</strong> Solid-state batteries (2x energy density)</li>
+						<li class="fragment"><strong>Recycling:</strong> 95%+ recovery rate possible</li>
+					</ul>
+					<div class="stat-box fragment" style="margin-top: 1rem;">
+						<p>Battery Cost Decline</p>
+						<div style="font-size: 0.8em;">
+							<span class="stat-number">$1,200</span> per kWh (2010)<br>
+							↓<br>
+							<span class="stat-number">$139</span> per kWh (2023)
+						</div>
+					</div>
+				</section>
+			</section>
+
+			<!-- Autonomous Driving -->
+			<section>
+				<section data-background="#c0392b">
+					<h2>Autonomous Driving</h2>
+					<p>The path to self-driving cars</p>
+				</section>
+
+				<section>
+					<h3>SAE Levels of Automation</h3>
+					<div style="font-size: 0.7em;">
+						<div class="fragment stat-box">
+							<strong>Level 0:</strong> No automation | Driver does everything
+						</div>
+						<div class="fragment stat-box">
+							<strong>Level 1:</strong> Driver assistance | Cruise control or steering assist
+						</div>
+						<div class="fragment stat-box">
+							<strong>Level 2:</strong> Partial automation | Car controls steering + speed
+						</div>
+						<div class="fragment stat-box">
+							<strong>Level 3:</strong> Conditional automation | Car drives, human ready to take over
+						</div>
+						<div class="fragment stat-box">
+							<strong>Level 4:</strong> High automation | Car drives in specific conditions
+						</div>
+						<div class="fragment stat-box">
+							<strong>Level 5:</strong> Full automation | No human input needed anywhere
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>Technologies Enabling Autonomy</h3>
+					<ul>
+						<li class="fragment"><strong>Computer Vision:</strong> Cameras interpret surroundings</li>
+						<li class="fragment"><strong>LiDAR:</strong> Laser scanning creates 3D maps</li>
+						<li class="fragment"><strong>Radar:</strong> All-weather object detection</li>
+						<li class="fragment"><strong>AI/Machine Learning:</strong> Neural networks for decision making</li>
+						<li class="fragment"><strong>HD Maps:</strong> Centimeter-accurate mapping</li>
+						<li class="fragment"><strong>V2X Communication:</strong> Car-to-car and car-to-infrastructure</li>
+					</ul>
+				</section>
+
+				<section>
+					<h3>Current Autonomous Systems</h3>
+					<div style="font-size: 0.75em;">
+						<div class="fragment stat-box">
+							<strong>Tesla Autopilot / FSD</strong><br>
+							Level 2+ | Vision-based | 400M+ miles
+						</div>
+						<div class="fragment stat-box">
+							<strong>Waymo</strong><br>
+							Level 4 | Robotaxis in Phoenix, SF | 20M+ autonomous miles
+						</div>
+						<div class="fragment stat-box">
+							<strong>GM Cruise</strong><br>
+							Level 4 | Limited deployment | Testing expansion
+						</div>
+						<div class="fragment stat-box">
+							<strong>Mercedes Drive Pilot</strong><br>
+							Level 3 | First certified L3 in US | Highway only
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>Challenges Ahead</h3>
+					<ul>
+						<li class="fragment"><strong>Edge Cases:</strong> Rare scenarios need training</li>
+						<li class="fragment"><strong>Weather:</strong> Snow, rain, fog affect sensors</li>
+						<li class="fragment"><strong>Regulation:</strong> Laws vary by region</li>
+						<li class="fragment"><strong>Liability:</strong> Who's responsible in accidents?</li>
+						<li class="fragment"><strong>Ethics:</strong> Trolley problem decisions</li>
+						<li class="fragment"><strong>Cybersecurity:</strong> Protecting from hacking</li>
+					</ul>
+				</section>
+			</section>
+
+			<!-- Environmental Impact -->
+			<section>
+				<section data-background="#2ecc71">
+					<h2>Environmental Impact</h2>
+					<p>Challenges and solutions</p>
+				</section>
+
+				<section>
+					<h3>Transportation Emissions</h3>
+					<div class="stat-box">
+						<p>Global CO₂ Emissions from Transport</p>
+						<div class="stat-number">24%</div>
+						<p style="font-size: 0.8em;">of total emissions (2022)</p>
+					</div>
+					<ul class="fragment" style="margin-top: 2rem; font-size: 0.8em;">
+						<li>Road vehicles: ~75% of transport emissions</li>
+						<li>Passenger cars: ~45% of road transport emissions</li>
+						<li>Average car: ~4.6 tons CO₂/year</li>
+					</ul>
+				</section>
+
+				<section>
+					<h3>Lifecycle Emissions Comparison</h3>
+					<div style="font-size: 0.75em;">
+						<div class="stat-box fragment">
+							<strong>Gasoline Car</strong><br>
+							Manufacturing: 6 tons CO₂<br>
+							Lifetime operation: 35 tons CO₂<br>
+							<div class="stat-number" style="font-size: 1.5em;">41 tons</div>
+						</div>
+						<div class="stat-box fragment">
+							<strong>Electric Car</strong><br>
+							Manufacturing: 9 tons CO₂ (battery intensive)<br>
+							Lifetime operation: 13 tons CO₂ (grid dependent)<br>
+							<div class="stat-number" style="font-size: 1.5em;">22 tons</div>
+						</div>
+						<p class="fragment" style="margin-top: 1rem;">
+							<strong>Result:</strong> EVs produce 46% less CO₂ over lifetime
+						</p>
+					</div>
+				</section>
+
+				<section>
+					<h3>Solutions and Innovations</h3>
+					<ul>
+						<li class="fragment"><strong>Electrification:</strong> Shift to EVs and clean grid</li>
+						<li class="fragment"><strong>Efficiency:</strong> Better aerodynamics, lighter materials</li>
+						<li class="fragment"><strong>Alternative Fuels:</strong> Hydrogen, synthetic fuels</li>
+						<li class="fragment"><strong>Shared Mobility:</strong> Carpooling, ride-sharing</li>
+						<li class="fragment"><strong>Public Transit:</strong> Reduce single-occupancy vehicles</li>
+						<li class="fragment"><strong>Urban Planning:</strong> Walkable cities, bike infrastructure</li>
+					</ul>
+				</section>
+
+				<section>
+					<h3>Circular Economy in Automotive</h3>
+					<div class="two-column">
+						<div>
+							<h4>Recycling</h4>
+							<ul style="font-size: 0.75em;">
+								<li class="fragment">95% of car by weight is recyclable</li>
+								<li class="fragment">Steel, aluminum reused</li>
+								<li class="fragment">Battery second-life storage</li>
+								<li class="fragment">95%+ battery material recovery</li>
+							</ul>
+						</div>
+						<div>
+							<h4>Sustainable Materials</h4>
+							<ul style="font-size: 0.75em;">
+								<li class="fragment">Recycled plastics in interiors</li>
+								<li class="fragment">Bio-based materials (soy foam)</li>
+								<li class="fragment">Vegan leather alternatives</li>
+								<li class="fragment">Reduced rare earth elements</li>
+							</ul>
+						</div>
+					</div>
+				</section>
+			</section>
+
+			<!-- Future of Mobility -->
+			<section>
+				<section data-background="#f39c12">
+					<h2>The Future of Mobility</h2>
+					<p>Where are we headed?</p>
+				</section>
+
+				<section>
+					<h3>Emerging Trends</h3>
+					<ul>
+						<li class="fragment"><strong>Mobility as a Service (MaaS):</strong> Subscription-based access</li>
+						<li class="fragment"><strong>Robotaxis:</strong> Autonomous ride-hailing fleets</li>
+						<li class="fragment"><strong>Flying Cars:</strong> eVTOL air taxis in development</li>
+						<li class="fragment"><strong>Hyperloop:</strong> High-speed tube transport</li>
+						<li class="fragment"><strong>Connected Cities:</strong> Smart infrastructure integration</li>
+						<li class="fragment"><strong>Personalization:</strong> AI learns driver preferences</li>
+					</ul>
+				</section>
+
+				<section>
+					<h3>Vehicle-to-Everything (V2X)</h3>
+					<div class="r-hstack" style="font-size: 0.75em;">
+						<div class="fragment stat-box">
+							<strong>V2V</strong><br>
+							Vehicle to Vehicle<br>
+							Share position, speed
+						</div>
+						<div class="fragment stat-box">
+							<strong>V2I</strong><br>
+							Vehicle to Infrastructure<br>
+							Traffic lights, signs
+						</div>
+						<div class="fragment stat-box">
+							<strong>V2G</strong><br>
+							Vehicle to Grid<br>
+							EV battery storage
+						</div>
+						<div class="fragment stat-box">
+							<strong>V2P</strong><br>
+							Vehicle to Pedestrian<br>
+							Safety alerts
+						</div>
+					</div>
+					<p class="fragment" style="margin-top: 2rem; font-size: 0.8em;">
+						<strong>Goal:</strong> Safer, more efficient traffic flow
+					</p>
+				</section>
+
+				<section>
+					<h3>Next-Gen Battery Tech</h3>
+					<ul>
+						<li class="fragment"><strong>Solid-State:</strong> Higher energy, faster charging, safer</li>
+						<li class="fragment"><strong>Lithium-Sulfur:</strong> 5x capacity potential</li>
+						<li class="fragment"><strong>Sodium-Ion:</strong> Cheaper, abundant materials</li>
+						<li class="fragment"><strong>Aluminum-Air:</strong> Ultra-high energy density</li>
+						<li class="fragment"><strong>Structural Batteries:</strong> Battery is part of chassis</li>
+					</ul>
+					<div class="stat-box fragment" style="margin-top: 1rem;">
+						<p>Future EV Range Target</p>
+						<div class="stat-number">1,000+</div>
+						<p style="font-size: 0.8em;">miles on single charge</p>
+					</div>
+				</section>
+
+				<section>
+					<h3>Transforming Car Ownership</h3>
+					<div class="two-column">
+						<div>
+							<h4>Traditional Model</h4>
+							<ul style="font-size: 0.75em;">
+								<li class="fragment">Own a car</li>
+								<li class="fragment">Park 95% of the time</li>
+								<li class="fragment">Depreciation</li>
+								<li class="fragment">Insurance, maintenance</li>
+								<li class="fragment">Single-purpose vehicle</li>
+							</ul>
+						</div>
+						<div>
+							<h4>Future Model</h4>
+							<ul style="font-size: 0.75em;">
+								<li class="fragment">On-demand access</li>
+								<li class="fragment">High utilization</li>
+								<li class="fragment">Pay per use</li>
+								<li class="fragment">Included in service</li>
+								<li class="fragment">Right vehicle for task</li>
+							</ul>
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h3>2030 Predictions</h3>
+					<ul>
+						<li class="fragment">50%+ of new cars sold will be electric</li>
+						<li class="fragment">Level 4 autonomy widely available in cities</li>
+						<li class="fragment">Average EV range: 500+ miles</li>
+						<li class="fragment">10-minute charging to 80%</li>
+						<li class="fragment">Majority of cars connected to cloud</li>
+						<li class="fragment">Significant reduction in car ownership in urban areas</li>
+					</ul>
+				</section>
+
+				<section>
+					<h3>2050 Vision</h3>
+					<div class="stat-box">
+						<p class="fragment">Zero-emission transportation</p>
+						<p class="fragment">Fully autonomous urban mobility</p>
+						<p class="fragment">Integrated multimodal transport systems</p>
+						<p class="fragment">Smart cities optimize traffic flow</p>
+						<p class="fragment">Accidents reduced by 90%+</p>
+					</div>
+					<p class="fragment" style="margin-top: 2rem; font-size: 0.9em;">
+						<strong>The car as we know it will transform from personal vehicle to intelligent mobility service</strong>
+					</p>
+				</section>
+			</section>
+
+			<!-- Key Statistics -->
+			<section data-background="#1abc9c">
+				<h2>Key Statistics</h2>
+				<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; font-size: 0.7em;">
+					<div class="stat-box">
+						<p>Global Cars on Road</p>
+						<div class="stat-number">1.4B+</div>
+					</div>
+					<div class="stat-box">
+						<p>Annual Production</p>
+						<div class="stat-number">80M+</div>
+					</div>
+					<div class="stat-box">
+						<p>EVs Sold (2023)</p>
+						<div class="stat-number">14M</div>
+					</div>
+					<div class="stat-box">
+						<p>Automotive Industry Jobs</p>
+						<div class="stat-number">60M+</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Conclusion -->
+			<section data-background-gradient="linear-gradient(45deg, #667eea 0%, #764ba2 100%)">
+				<h2>Conclusion</h2>
+				<ul>
+					<li class="fragment">Cars have revolutionized human mobility over 135+ years</li>
+					<li class="fragment">We're in the midst of the biggest transformation: electrification</li>
+					<li class="fragment">Autonomous technology will reshape transportation</li>
+					<li class="fragment">Environmental challenges require sustainable solutions</li>
+					<li class="fragment">The future is connected, shared, and intelligent</li>
+				</ul>
+				<p class="fragment" style="margin-top: 2rem; font-size: 1.2em;">
+					<strong>The road ahead is exciting!</strong>
+				</p>
+			</section>
+
+			<!-- Thank You -->
+			<section data-auto-animate data-background-gradient="linear-gradient(45deg, #1a1a2e, #16213e)">
+				<h1 data-id="title" style="font-size: 3em;">Thank You!</h1>
+				<p data-id="subtitle">Questions?</p>
+				<p style="font-size: 0.8em; margin-top: 3rem;">
+					Use arrow keys to navigate | Press 'F' for fullscreen | Press 'S' for speaker notes
+				</p>
+			</section>
+
+		</div>
+	</div>
+
+	<script src="dist/reveal.js"></script>
+	<script src="plugin/notes/notes.js"></script>
+	<script src="plugin/markdown/markdown.js"></script>
+	<script src="plugin/highlight/highlight.js"></script>
+	<script src="plugin/zoom/zoom.js"></script>
+	<script src="plugin/search/search.js"></script>
+
+	<script>
+		Reveal.initialize({
+			hash: true,
+			center: true,
+			slideNumber: 'c/t',
+			transition: 'slide',
+			transitionSpeed: 'default',
+			backgroundTransition: 'fade',
+			width: 1280,
+			height: 720,
+			margin: 0.04,
+			plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealZoom, RevealSearch ]
+		});
+	</script>
+</body>
+</html>
